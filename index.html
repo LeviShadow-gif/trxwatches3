@@ -1,0 +1,2582 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRX Royal Watches – Luxury Timepieces Dubai</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1a1a1a;
+            --text-light: #555;
+            --accent: #0a0a0a;
+            --border: #ddd;
+            --border-light: #eaeaea;
+            --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
+            --shadow-md: 0 8px 28px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 18px 50px rgba(0, 0, 0, 0.12);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --radius-xs: 6px;
+            --transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --gold: #b8943a;
+            --gold-light: #d4af37;
+            --gold-pale: #f5ecd7;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+            scrollbar-width: none;
+        }
+
+        html::-webkit-scrollbar {
+            display: none;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fff;
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+            padding-bottom: 0;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .serif {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.8rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1rem;
+            }
+        }
+
+        /* TRX Title - reduced height */
+        .trx-title-strip {
+            text-align: center;
+            padding: 0.8rem 1rem 0.4rem;
+            background: #fff;
+        }
+
+        .trx-title-strip h1 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            color: #000;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .trx-title-strip .trx-sub {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: #888;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+        }
+
+        /* Navbar Black - Professional */
+        .navbar {
+            background: #000;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #222;
+            padding: 0.65rem 0;
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled {
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+            padding: 0.5rem 0;
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #fff;
+            background: #fff;
+            flex-shrink: 0;
+        }
+
+        .logo-text {
+            color: #fff;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            line-height: 1;
+        }
+
+        .logo-text small {
+            display: block;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.5rem;
+            font-weight: 400;
+            letter-spacing: 0.12em;
+            color: #aaa;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.6rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #bbb;
+            font-weight: 500;
+            font-size: 0.7rem;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            transition: color 0.3s;
+            position: relative;
+            padding: 0.25rem 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 1.5px;
+            background: var(--gold-light);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #fff;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 1.1rem;
+            align-items: center;
+        }
+
+        .nav-actions a,
+        .nav-actions button {
+            color: #ccc;
+            font-size: 1.05rem;
+            transition: color 0.3s;
+            background: none;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .nav-actions a:hover,
+        .nav-actions button:hover {
+            color: #fff;
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            color: #ccc;
+            font-size: 1.4rem;
+            cursor: pointer;
+        }
+
+        @media (max-width: 1024px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: #000;
+                flex-direction: column;
+                padding: 1.5rem;
+                gap: 1rem;
+                border-top: 1px solid #222;
+                z-index: 999;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: block;
+            }
+        }
+
+        /* =========================
+   PERFECT MOBILE NAVBAR
+========================= */
+
+        .mobile-bottom-nav {
+
+            display: none;
+
+            position: fixed;
+
+            left: 0;
+            bottom: 0;
+
+            width: 100%;
+
+            height: 64px;
+
+            background: #000;
+
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+            z-index: 99999;
+
+            padding: 0;
+
+            box-shadow: 0 -5px 25px rgba(0, 0, 0, 0.35);
+            padding-bottom: env(safe-area-inset-bottom);
+
+            height: calc(64px + env(safe-area-inset-bottom));
+
+        }
+
+        /* INNER */
+
+        .mobile-bottom-nav .bottom-nav-inner {
+
+            width: 100%;
+            height: 100%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-around;
+        }
+
+        /* LINKS */
+
+        .mobile-bottom-nav a {
+
+            flex: 1;
+
+            height: 100%;
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-decoration: none;
+
+            color: #777;
+
+            font-size: 9px;
+
+            font-weight: 600;
+
+            letter-spacing: .05em;
+
+            text-transform: uppercase;
+
+            gap: 4px;
+
+            transition: .3s;
+        }
+
+        /* ICON */
+
+        .mobile-bottom-nav a i {
+
+            font-size: 17px;
+
+            line-height: 1;
+        }
+
+        /* ACTIVE */
+
+        .mobile-bottom-nav a.active,
+        .mobile-bottom-nav a:hover {
+
+            color: #fff;
+        }
+
+        /* MOBILE */
+
+        @media(max-width:768px) {
+
+            .mobile-bottom-nav {
+                display: block;
+            }
+
+            body {
+                padding-bottom: calc(64px + env(safe-area-inset-bottom));
+            }
+
+            .footer {
+                padding-bottom: 85px;
+            }
+
+            .whatsapp-float {
+                bottom: 85px !important;
+            }
+
+            .back-to-top {
+                bottom: 145px !important;
+            }
+        }
+
+        /* Hero Video 16:9 No Zoom - text removed */
+        .hero {
+            position: relative;
+            width: 100%;
+            background: #000;
+            overflow: hidden;
+        }
+
+        .hero-video-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            background: #000;
+        }
+
+        .hero-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            pointer-events: none;
+            background: #000;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.3);
+            z-index: 1;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.85rem 2.2rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .btn-light {
+            background: #fff;
+            color: #000;
+        }
+
+        .btn-light:hover {
+            background: #e0e0e0;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-outline-light {
+            background: transparent;
+            color: #fff;
+            border: 2px solid #fff;
+        }
+
+        .btn-outline-light:hover {
+            background: #fff;
+            color: #000;
+        }
+
+        .btn-dark {
+            background: #000;
+            color: #fff;
+        }
+
+        .btn-dark:hover {
+            background: #222;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-gold {
+            background: var(--gold);
+            color: #fff;
+        }
+
+        .btn-gold:hover {
+            background: #a37e2e;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(184, 148, 58, 0.3);
+        }
+
+        /* Section Headers */
+        .section-title {
+            text-align: center;
+            font-size: clamp(1.6rem, 3vw, 2.2rem);
+            margin-bottom: 0.3rem;
+            color: #000;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #777;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 2.5rem;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+        }
+
+        .section-divider {
+            width: 50px;
+            height: 3px;
+            background: #000;
+            margin: 0.5rem auto 1.5rem;
+            border-radius: 2px;
+        }
+
+        .section-divider.gold {
+            background: var(--gold);
+        }
+
+        /* Luxury Watch Brands Slider */
+        .brands-slider-section {
+            padding: 4.5rem 0;
+            background: #fff;
+        }
+
+        .brand-slider {
+            display: flex;
+            overflow-x: auto;
+            gap: 1rem;
+            scroll-snap-type: x mandatory;
+            scrollbar-width: none;
+            -webkit-overflow-scrolling: touch;
+            padding-bottom: 0.5rem;
+        }
+
+        .brand-slider::-webkit-scrollbar {
+            display: none;
+        }
+
+        .brand-card {
+            flex: 0 0 auto;
+            width: 260px;
+            position: relative;
+            border-radius: var(--radius);
+            overflow: hidden;
+            scroll-snap-align: start;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .brand-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .brand-card img {
+            width: 100%;
+            aspect-ratio: 4/5;
+            object-fit: cover;
+            display: block;
+        }
+
+        .brand-card .brand-overlay-name {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            bottom: 10px;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #fff;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+        }
+
+        @media (max-width: 600px) {
+            .brand-card {
+                width: 200px;
+            }
+
+            .brand-card .brand-overlay-name {
+                font-size: 0.7rem;
+                right: 6px;
+            }
+        }
+
+        /* Who We Are + Magazine Collage */
+        .who-we-are {
+            padding: 5rem 0;
+            background: #fafafa;
+        }
+
+        .who-text {
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            text-align: center;
+            font-size: 0.95rem;
+            color: #444;
+            line-height: 1.85;
+        }
+
+        /* Updated Asymmetrical Magazine Collage */
+        /* =========================
+   PERFECT INSTAGRAM COLLAGE
+========================= */
+
+        .collage-grid {
+            display: grid;
+
+            grid-template-columns: 40% 60%;
+            grid-template-rows: 170px 170px 140px;
+
+            gap: 10px;
+
+            width: 100%;
+            max-width: 360px;
+
+            margin: auto;
+        }
+
+        /* IMAGE BOX */
+
+        .collage-img-wrap {
+            overflow: hidden;
+            border-radius: 18px;
+            position: relative;
+            background: #111;
+        }
+
+        /* IMAGE */
+
+        .collage-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* LAYOUT */
+
+        .img6-wrap {
+            grid-column: 1/2;
+            grid-row: 1/3;
+        }
+
+        .img7-wrap {
+            grid-column: 2/3;
+            grid-row: 1/2;
+        }
+
+        .img8-wrap {
+            grid-column: 1/2;
+            grid-row: 3/4;
+        }
+
+        .img9-wrap {
+            grid-column: 2/3;
+            grid-row: 2/4;
+        }
+
+        .img10-wrap {
+            grid-column: 1/3;
+            height: 120px;
+        }
+
+        /* DESKTOP */
+
+        @media(min-width:769px) {
+
+            .collage-grid {
+
+                max-width: 850px;
+
+                grid-template-columns: 35% 65%;
+
+                grid-template-rows:
+                    240px 240px 180px;
+            }
+
+            .img10-wrap {
+                height: 180px;
+            }
+        }
+
+        /* Buying Process Section */
+        .buying-process-section {
+            padding: 5rem 0;
+            background: #fff;
+        }
+
+        .buying-process-section .process-intro {
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            text-align: center;
+            font-size: 0.95rem;
+            color: #444;
+            line-height: 1.85;
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .process-step {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            border-radius: var(--radius);
+            background: #fafafa;
+            border: 1px solid var(--border-light);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .process-step:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+            border-color: var(--gold-light);
+        }
+
+        .process-step-number {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #000;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin: 0 auto 1rem;
+        }
+
+        .process-step h4 {
+            font-size: 1rem;
+            margin-bottom: 0.6rem;
+            color: #000;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .process-step p {
+            font-size: 0.85rem;
+            color: #555;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 768px) {
+            .process-steps {
+                grid-template-columns: 1fr;
+                gap: 1.2rem;
+            }
+
+            .process-step {
+                padding: 1.5rem 1.2rem;
+            }
+        }
+
+        /* Video Showcase 16:9 */
+        .video-showcase {
+            padding: 4rem 0;
+            background: #fafafa;
+        }
+
+        .video-wrapper-16-9 {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            background: #000;
+            border: 2px solid #eee;
+        }
+
+        .video-wrapper-16-9 video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: #000;
+        }
+
+        /* Collection Product Cards */
+        .collection-section {
+            padding: 4.5rem 0;
+            background: #fff;
+        }
+
+        .collection-section.bg-light {
+            background: #fafafa;
+        }
+
+        .collection-grid-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .watch-card {
+            background: #fff;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-light);
+            transition: var(--transition);
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .watch-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+            border-color: #d5c89e;
+        }
+
+        .watch-card .watch-img-wrap {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 1/1;
+            background: #f9f9f9;
+        }
+
+        .watch-card .watch-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .watch-card:hover .watch-img-wrap img {
+            transform: scale(1.08);
+        }
+
+        .watch-card .watch-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: #000;
+            color: #fff;
+            font-size: 0.6rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 0.35rem 0.8rem;
+            border-radius: 50px;
+            z-index: 2;
+        }
+
+        .watch-card .watch-badge.gold-badge {
+            background: var(--gold);
+        }
+
+        .watch-card .watch-info {
+            padding: 1.2rem 1rem;
+            text-align: center;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .watch-card .watch-model {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: #000;
+            margin-bottom: 0.25rem;
+            letter-spacing: 0.02em;
+        }
+
+        .watch-card .watch-ref {
+            font-size: 0.65rem;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+
+        .watch-card .watch-price {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.15rem;
+            color: #000;
+            letter-spacing: 0.03em;
+        }
+
+        .watch-card .watch-price .currency {
+            font-size: 0.7rem;
+            color: #888;
+            font-weight: 400;
+        }
+
+        .watch-card .btn-card {
+            display: inline-block;
+            margin-top: 0.7rem;
+            padding: 0.5rem 1.4rem;
+            font-size: 0.65rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            border-radius: 50px;
+            text-decoration: none;
+            background: #000;
+            color: #fff;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            align-self: center;
+        }
+
+        .watch-card .btn-card:hover {
+            background: #222;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 900px) {
+            .collection-grid-cards {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .collection-grid-cards {
+                grid-template-columns: 1fr 1fr;
+                gap: 0.6rem;
+            }
+
+            .watch-card .watch-info {
+                padding: 0.8rem 0.5rem;
+            }
+
+            .watch-card .watch-model {
+                font-size: 0.75rem;
+            }
+
+            .watch-card .watch-price {
+                font-size: 0.9rem;
+            }
+
+            .watch-card .btn-card {
+                font-size: 0.55rem;
+                padding: 0.4rem 1rem;
+            }
+        }
+
+        /* Explore Brands Grid */
+        .brands-new {
+            padding: 4.5rem 0;
+            background: #fff;
+        }
+
+        .brands-new-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.8rem;
+            margin-top: 2rem;
+        }
+
+        .brand-mini-card {
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            cursor: pointer;
+            transition: var(--transition);
+            aspect-ratio: 1/1;
+            box-shadow: var(--shadow-sm);
+            background: #fff;
+            border: 1px solid var(--border-light);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 0.5rem;
+        }
+
+        .brand-mini-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+            border-color: #d5c89e;
+        }
+
+        .brand-mini-card img {
+            width: 65%;
+            height: 50%;
+            object-fit: contain;
+        }
+
+        .brand-name-tag {
+            font-size: 0.6rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #000;
+            margin-top: 0.3rem;
+            text-align: center;
+            font-family: 'Inter', sans-serif;
+        }
+
+        @media (max-width: 600px) {
+            .brands-new-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 0.4rem;
+            }
+
+            .brand-mini-card {
+                padding: 0.3rem;
+            }
+
+            .brand-mini-card img {
+                width: 55%;
+                height: 42%;
+            }
+
+            .brand-name-tag {
+                font-size: 0.45rem;
+                letter-spacing: 0.03em;
+            }
+        }
+
+        /* Showroom 16:9 */
+        .showroom-section {
+            padding: 4.5rem 0;
+            background: #fafafa;
+        }
+
+        .showroom-content {
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .showroom-text {
+            flex: 1;
+            min-width: 280px;
+            font-size: 0.95rem;
+            color: #444;
+            line-height: 1.9;
+        }
+
+        .showroom-img {
+            flex: 1;
+            min-width: 280px;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            aspect-ratio: 16/9;
+            position: relative;
+        }
+
+        .showroom-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            position: absolute;
+            inset: 0;
+        }
+
+        @media (max-width: 768px) {
+            .showroom-content {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .showroom-img {
+                aspect-ratio: 16/9;
+                width: 100%;
+            }
+        }
+
+        /* Reviews */
+        .reviews-section {
+            padding: 4.5rem 0;
+            background: #fff;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .review-card {
+            background: #fff;
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius);
+            padding: 1.8rem;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .review-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+
+        .review-stars {
+            color: #e8b830;
+            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+            letter-spacing: 0.1em;
+        }
+
+        .review-text {
+            font-size: 0.9rem;
+            color: #444;
+            line-height: 1.8;
+            font-style: italic;
+            margin-bottom: 1rem;
+            border-left: 3px solid #eee;
+            padding-left: 1rem;
+        }
+
+        .review-author {
+            font-weight: 600;
+            font-size: 0.85rem;
+            color: #000;
+        }
+
+        .review-author span {
+            display: block;
+            font-weight: 400;
+            font-size: 0.72rem;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        @media (max-width: 400px) {
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Horizontal Image Slider with Text Overlays */
+        .image-slider-section {
+            padding: 4rem 0;
+            background: #fafafa;
+        }
+
+        .image-slider {
+            display: flex;
+            overflow-x: auto;
+            gap: 1rem;
+            scroll-snap-type: x mandatory;
+            scrollbar-width: none;
+            -webkit-overflow-scrolling: touch;
+            padding-bottom: 0.3rem;
+        }
+
+        .image-slider::-webkit-scrollbar {
+            display: none;
+        }
+
+        .image-slider .slide-card {
+            flex: 0 0 auto;
+            width: 280px;
+            border-radius: var(--radius-sm);
+            scroll-snap-align: start;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            background: #fff;
+            border: 1px solid var(--border-light);
+        }
+
+        .image-slider .slide-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .image-slider .slide-card .slide-img-wrap {
+            aspect-ratio: 4/3;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .image-slider .slide-card .slide-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .image-slider .slide-card:hover .slide-img-wrap img {
+            transform: scale(1.07);
+        }
+
+        .image-slider .slide-card .slide-caption {
+            padding: 0.8rem 0.9rem;
+            text-align: center;
+        }
+
+        .image-slider .slide-card .slide-caption .slide-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 0.78rem;
+            color: #000;
+            letter-spacing: 0.03em;
+            margin-bottom: 0.2rem;
+            text-transform: uppercase;
+        }
+
+        .image-slider .slide-card .slide-caption .slide-desc {
+            font-size: 0.65rem;
+            color: #777;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .image-slider .slide-card {
+                width: 220px;
+            }
+        }
+
+        /* Authentication Section */
+        .auth-section {
+            padding: 4.5rem 0;
+            background: #fff;
+        }
+
+        .auth-content {
+            max-width: 850px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .auth-content .auth-img-mid {
+            width: 100%;
+            max-width: 600px;
+            border-radius: var(--radius);
+            margin: 2rem auto;
+            display: block;
+            box-shadow: var(--shadow-md);
+            object-fit: cover;
+        }
+
+        .auth-content .auth-text-block {
+            text-align: left;
+            margin: 1.5rem 0;
+        }
+
+        .auth-content .auth-text-block h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            color: #000;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .auth-content .auth-text-block p {
+            font-size: 0.9rem;
+            color: #444;
+            line-height: 1.8;
+        }
+
+        .auth-intro {
+            font-size: 0.95rem;
+            color: #444;
+            line-height: 1.85;
+            text-align: left;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Contact Form */
+        .contact-section {
+            padding: 4.5rem 0;
+            background: #fafafa;
+        }
+
+        .contact-box {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: var(--radius);
+            padding: 2.5rem 2rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-light);
+        }
+
+        .contact-box .form-group {
+            margin-bottom: 1.2rem;
+        }
+
+        .contact-box label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.4rem;
+            color: #000;
+        }
+
+        .contact-box label span {
+            color: #c00;
+        }
+
+        .contact-box input,
+        .contact-box select,
+        .contact-box textarea {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: var(--radius-xs);
+            font-size: 0.9rem;
+            font-family: 'Inter', sans-serif;
+            transition: border-color 0.3s;
+            outline: none;
+            background: #fafafa;
+        }
+
+        .contact-box input:focus,
+        .contact-box select:focus,
+        .contact-box textarea:focus {
+            border-color: #000;
+            background: #fff;
+        }
+
+        .contact-box textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .contact-btns {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: #fff;
+            flex: 1;
+            min-width: 140px;
+            justify-content: center;
+        }
+
+        .btn-whatsapp:hover {
+            background: #1fb855;
+            transform: translateY(-2px);
+        }
+
+        .btn-email {
+            background: #000;
+            color: #fff;
+            flex: 1;
+            min-width: 140px;
+            justify-content: center;
+        }
+
+        .btn-email:hover {
+            background: #222;
+            transform: translateY(-2px);
+        }
+
+        /* Map */
+        .map-section {
+            padding: 4rem 0;
+            background: #fff;
+        }
+
+        .map-wrapper {
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-light);
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 380px;
+            border: none;
+            display: block;
+        }
+
+        @media (max-width: 600px) {
+            .map-wrapper iframe {
+                height: 260px;
+            }
+        }
+
+        /* Footer */
+        .footer {
+            background: #000;
+            color: #999;
+            padding: 3.5rem 0 1rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .footer-col h4 {
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-col ul li a {
+            color: #777;
+            text-decoration: none;
+            font-size: 0.82rem;
+            transition: 0.3s;
+        }
+
+        .footer-col ul li a:hover {
+            color: #fff;
+        }
+
+        .footer-col p {
+            font-size: 0.82rem;
+            line-height: 1.7;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 0.7rem;
+            margin-top: 0.5rem;
+        }
+
+        .social-links a {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            border: 1px solid #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            transition: 0.3s;
+            font-size: 0.85rem;
+            text-decoration: none;
+        }
+
+        .social-links a:hover {
+            background: #fff;
+            color: #000;
+            border-color: #fff;
+        }
+
+        .payment-icons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 1.5rem 0;
+        }
+
+        .pay-card {
+            width: 50px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.3s ease;
+        }
+
+        .pay-card:hover {
+            transform: translateY(-2px) scale(1.06);
+        }
+
+        .pay-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #1a1a1a;
+            padding-top: 1.2rem;
+            text-align: center;
+            font-size: 0.75rem;
+            color: #555;
+            letter-spacing: 0.03em;
+        }
+
+        @media (max-width: 768px) {
+            .footer {
+                padding-bottom: 5rem;
+            }
+        }
+
+        /* Floating Buttons */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 1.8rem;
+            width: 50px;
+            height: 50px;
+            background: #25D366;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            z-index: 999;
+            box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            border: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 32px rgba(37, 211, 102, 0.55);
+            background: #20bd5a;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 6rem;
+            right: 1.8rem;
+            width: 42px;
+            height: 42px;
+            background: #000;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 998;
+            opacity: 0;
+            pointer-events: none;
+            transition: 0.3s;
+            border: none;
+            font-size: 0.9rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .back-to-top:hover {
+            background: #333;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 600px) {
+            .whatsapp-float {
+                bottom: 5.5rem;
+                right: 1rem;
+                width: 44px;
+                height: 44px;
+                font-size: 1.2rem;
+            }
+
+            .back-to-top {
+                bottom: 9rem;
+                right: 1rem;
+                width: 36px;
+                height: 36px;
+            }
+        }
+
+        /* Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Second Video Section */
+        .video-showcase-alt {
+            padding: 4rem 0;
+            background: #fff;
+        }
+
+        html,
+        body {
+            background: #000;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Main sections white rahe */
+        section,
+        main,
+        header,
+        .container {
+            background: transparent;
+        }
+
+        /* Footer black */
+        .footer,
+        .mobile-bottom-nav {
+            background: #000 !important;
+        }
+
+        /* iPhone/Samsung bottom white glow fix */
+        body::after {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- TRX Title (reduced height) -->
+    <div class="trx-title-strip">
+        <h1>TRX</h1>
+        <p class="trx-sub">Royal Watches</p>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="https://i.postimg.cc/0Q06J8ST/Chat-GPT-Image-May-9-2026-10-20-00-AM.png" alt="TRX Logo"
+                    class="logo-icon">
+                <div class="logo-text">Royal Watches<small>Since 2025</small></div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#brands">Brands</a></li>
+                <li><a href="#who">About</a></li>
+                <li><a href="#buying">Buying</a></li>
+                <li><a href="#rolex">Rolex</a></li>
+                <li><a href="#patek">Patek Philippe</a></li>
+                <li><a href="#rm">Richard Mille</a></li>
+                <li><a href="#ap">Audemars Piguet</a></li>
+                <li><a href="#explore">Explore</a></li>
+                <li><a href="#showroom">Showroom</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></a>
+                <a href="#" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+                <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-bottom-nav" id="mobileBottomNav">
+        <div class="bottom-nav-inner">
+            <a href="#home" class="active"><i class="fa-solid fa-house"></i><span>Home</span></a>
+            <a href="#brands"><i class="fa-solid fa-gem"></i><span>Brands</span></a>
+            <a href="#explore"><i class="fa-solid fa-compass"></i><span>Explore</span></a>
+
+            <a href="#contact"><i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+        </div>
+    </nav>
+
+    <!-- Hero Video 16:9 No text -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="videos/1.1.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+    </section>
+
+    <!-- Luxury Watch Brands Slider -->
+    <section class="brands-slider-section" id="brands">
+        <div class="container">
+            <h2 class="section-title reveal">LUXURY WATCH BRANDS</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle reveal">Curated Selection of Haute Horlogerie</p>
+            <div class="brand-slider reveal">
+                <div class="brand-card">
+                    <img src="https://i.postimg.cc/Yqmrsnk8/1.jpg" alt="Patek Philippe" loading="lazy">
+                    <div class="brand-overlay-name">Patek Philippe</div>
+                </div>
+                <div class="brand-card">
+                    <img src="https://i.postimg.cc/15NmjCPJ/2.jpg" alt="Audemars Piguet" loading="lazy">
+                    <div class="brand-overlay-name">Audemars Piguet</div>
+                </div>
+                <div class="brand-card">
+                    <img src="https://i.postimg.cc/J4Br26mx/3.jpg" alt="Cartier" loading="lazy">
+                    <div class="brand-overlay-name">Cartier</div>
+                </div>
+                <div class="brand-card">
+                    <img src="https://i.postimg.cc/QxW8y4sf/4.jpg" alt="Hublot" loading="lazy">
+                    <div class="brand-overlay-name">Hublot</div>
+                </div>
+                <div class="brand-card">
+                    <img src="https://i.postimg.cc/yYS1bQBX/5.jpg" alt="Richard Mille" loading="lazy">
+                    <div class="brand-overlay-name">Richard Mille</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who We Are + Magazine Collage -->
+    <section class="who-we-are" id="who">
+        <div class="container">
+            <h2 class="section-title reveal">WHO WE ARE</h2>
+            <div class="section-divider gold"></div>
+            <p class="who-text reveal">TRX Luxury Watches is a trusted watch dealer in Dubai with a vast collection of
+                high-end watches from Patek Philippe to Audemars Piguet. These pre-owned watches can be shipped
+                globally. Unlike other watch houses, we specialize in getting you the best deal on some of the most
+                exclusive watches. We also allow our clients to swap their existing premium watches for another one. We
+                are the only company in the UAE offering consignment services on watches around the globe. This allows
+                sellers to get the best price possible for their premium timepieces.</p>
+            <!-- Updated Asymmetrical Magazine-Style Collage -->
+            <div class="collage-grid reveal">
+                <div class="collage-img-wrap img6-wrap">
+                    <div class="collage-gold-accent"></div>
+                    <img src="https://i.postimg.cc/85H4DmSM/6.jpg" alt="Luxury Watch 6" loading="lazy">
+                </div>
+                <div class="collage-img-wrap img7-wrap">
+                    <div class="collage-gold-accent"></div>
+                    <img src="https://i.postimg.cc/wvV2HQpm/7.jpg" alt="Luxury Watch 7" loading="lazy">
+                </div>
+                <div class="collage-img-wrap img8-wrap">
+                    <div class="collage-gold-accent"></div>
+                    <img src="https://i.postimg.cc/gJDsdHWR/8.jpg" alt="Luxury Watch 8" loading="lazy">
+                </div>
+                <div class="collage-img-wrap img9-wrap">
+                    <div class="collage-gold-accent"></div>
+                    <img src="https://i.postimg.cc/ydPjByH0/9.jpg" alt="Luxury Watch 9" loading="lazy">
+                </div>
+                <div class="collage-img-wrap img10-wrap">
+                    <div class="collage-gold-accent"></div>
+                    <img src="https://i.postimg.cc/63wcD1Df/10.jpg" alt="Luxury Watch 10" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buying Luxury Watches in Dubai -->
+    <section class="buying-process-section" id="buying">
+        <div class="container">
+            <h2 class="section-title reveal">Buying Luxury Watches in Dubai</h2>
+            <div class="section-divider gold"></div>
+            <p class="process-intro reveal">In order to make things seamless for you, we have a very subtle and direct
+                process of buying luxury pre-owned watches in Dubai. We have many new and used luxury watches in Dubai
+                to choose from. You can find a suitable watch listing and hit the buy button. Upon paying through one of
+                the available methods, you will get the watch delivered or you can choose to pick it up from our store.
+            </p>
+            <div class="process-steps reveal">
+                <div class="process-step">
+                    <div class="process-step-number">01</div>
+                    <h4>Browse Our Collection</h4>
+                    <p>TRX Luxury watches has a wide selection of luxury watches available from different luxury brands,
+                        including Patek Philippe, Richard Mille and Audemars Piguet, among others. Browse through the
+                        watches that are available in stock on our website. All details are mentioned on the listing
+                        page along with pictures.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-step-number">02</div>
+                    <h4>Select Your Watch</h4>
+                    <p>Once you have glanced at all the new and pre-owned watches we offer, select the one you want.
+                        Take note of the case size, lug-to-lug measurement, and case thickness to determine the best fit
+                        for your wrist size.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-step-number">03</div>
+                    <h4>Make the Payment</h4>
+                    <p>TRX Luxury watches offers all types of payment methods. Pay online using credit/debit card or net
+                        banking, or drop a cheque or wire transfer. One of our agents will guide you through it and make
+                        the whole process hassle-free.</p>
+                </div>
+            </div>
+            <p style="text-align:center;margin-top:2rem;font-weight:600;color:#000;font-size:0.9rem;">That's it! Once we
+                receive confirmation along with the payment, we will ship the watch via our courier partners or send it
+                through one of our drivers. You should get the watch at your doorstep within <strong>72 hours</strong>
+                of placing your order.</p>
+        </div>
+    </section>
+
+    <!-- Second Video Showcase -->
+    <section class="video-showcase-alt">
+        <div class="container">
+            <h2 class="section-title reveal">See Our Collection in Motion</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle reveal">Experience the Craftsmanship</p>
+            <div class="video-wrapper-16-9 reveal">
+                <video autoplay muted loop playsinline>
+                    <source src="videos/3.1.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rolex Collection with Cards -->
+    <section class="collection-section" id="rolex">
+        <div class="container">
+            <h2 class="section-title reveal">Rolex Collection</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle reveal">Timeless Elegance & Precision</p>
+            <div class="collection-grid-cards reveal">
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/Kv6JFzTj/12.jpg" alt="Rolex Submariner Date" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Submariner Date</h4>
+                        <p class="watch-ref">Ref. 126610LN</p>
+                        <p class="watch-price"><span class="currency">USD </span>$14,500</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge gold-badge">Hot Pick</span>
+                        <img src="https://i.postimg.cc/tCK2yT6q/13.jpg" alt="Rolex Daytona" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Daytona</h4>
+                        <p class="watch-ref">Ref. 116500LN</p>
+                        <p class="watch-price"><span class="currency">USD </span>$28,900</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/5Nhn10zx/14.jpg" alt="Rolex GMT-Master II" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">GMT-Master II</h4>
+                        <p class="watch-ref">Ref. 126710BLRO</p>
+                        <p class="watch-price"><span class="currency">USD </span>$18,750</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/VLxD16tk/15.jpg" alt="Rolex Datejust 41" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Datejust 41</h4>
+                        <p class="watch-ref">Ref. 126334</p>
+                        <p class="watch-price"><span class="currency">USD </span>$9,800</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge gold-badge">Rare</span>
+                        <img src="https://i.postimg.cc/m2v8RD9Z/16.jpg" alt="Rolex Day-Date 40" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Day-Date 40</h4>
+                        <p class="watch-ref">Ref. 228238</p>
+                        <p class="watch-price"><span class="currency">USD </span>$35,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/3J4nPpkd/17.jpg" alt="Rolex Yacht-Master" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Yacht-Master</h4>
+                        <p class="watch-ref">Ref. 126622</p>
+                        <p class="watch-price"><span class="currency">USD </span>$16,200</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patek Philippe Collection with Cards -->
+    <section class="collection-section bg-light" id="patek">
+        <div class="container">
+            <h2 class="section-title reveal">Patek Philippe Collection</h2>
+            <div class="section-divider gold"></div>
+            <p class="section-subtitle reveal">Heritage & Haute Horlogerie</p>
+            <div class="collection-grid-cards reveal">
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge gold-badge">Grail</span>
+                        <img src="https://i.postimg.cc/DzyCpNsq/18.jpg" alt="Patek Philippe Nautilus" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Nautilus 5711</h4>
+                        <p class="watch-ref">Ref. 5711/1A-010</p>
+                        <p class="watch-price"><span class="currency">USD </span>$95,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/SKNZ1P88/19.jpg" alt="Patek Philippe Aquanaut" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Aquanaut</h4>
+                        <p class="watch-ref">Ref. 5167A-001</p>
+                        <p class="watch-price"><span class="currency">USD </span>$52,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/W4b9Yyrg/20.jpg" alt="Patek Philippe Calatrava" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Calatrava</h4>
+                        <p class="watch-ref">Ref. 5227J-001</p>
+                        <p class="watch-price"><span class="currency">USD </span>$22,500</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/1z5W7d6F/21.jpg" alt="Patek Philippe Complications"
+                            loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Complications</h4>
+                        <p class="watch-ref">Ref. 5396R-011</p>
+                        <p class="watch-price"><span class="currency">USD </span>$42,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge gold-badge">Masterpiece</span>
+                        <img src="https://i.postimg.cc/mr2dpnMH/22.jpg" alt="Patek Philippe Grand Complications"
+                            loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Grand Complications</h4>
+                        <p class="watch-ref">Ref. 5270J-001</p>
+                        <p class="watch-price"><span class="currency">USD </span>$78,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/g2KSDpwH/23.jpg" alt="Patek Philippe World Time" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">World Time</h4>
+                        <p class="watch-ref">Ref. 5230R-001</p>
+                        <p class="watch-price"><span class="currency">USD </span>$55,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Richard Mille Collection with Cards -->
+    <section class="collection-section" id="rm">
+        <div class="container">
+            <h2 class="section-title reveal">Richard Mille Collection</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle reveal">Ultra-Luxury & Innovation</p>
+            <div class="collection-grid-cards reveal">
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge gold-badge">Exclusive</span>
+                        <img src="https://i.postimg.cc/PfZMyH9X/24.jpg" alt="RM 055 Bubba Watson" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">RM 055</h4>
+                        <p class="watch-ref">Bubba Watson</p>
+                        <p class="watch-price"><span class="currency">USD </span>$185,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/sfSJmzqy/25.jpg" alt="RM 011 Flyback" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">RM 011</h4>
+                        <p class="watch-ref">Flyback Chronograph</p>
+                        <p class="watch-price"><span class="currency">USD </span>$145,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/Dfsc6hHn/26.jpg" alt="RM 030" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">RM 030</h4>
+                        <p class="watch-ref">Automatic</p>
+                        <p class="watch-price"><span class="currency">USD </span>$120,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge gold-badge">Grail</span>
+                        <img src="https://i.postimg.cc/SQ8Gd434/27.jpg" alt="RM 035 Rafael Nadal" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">RM 035</h4>
+                        <p class="watch-ref">Rafael Nadal</p>
+                        <p class="watch-price"><span class="currency">USD </span>$210,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/xjHP5Qh2/28.jpg" alt="RM 010" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">RM 010</h4>
+                        <p class="watch-ref">Automatic</p>
+                        <p class="watch-price"><span class="currency">USD </span>$95,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/bYbRgPWc/29.jpg" alt="RM 67-01" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">RM 67-01</h4>
+                        <p class="watch-ref">Extra Flat</p>
+                        <p class="watch-price"><span class="currency">USD </span>$160,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audemars Piguet Collection with Cards -->
+    <section class="collection-section bg-light" id="ap">
+        <div class="container">
+            <h2 class="section-title reveal">Audemars Piguet Collection</h2>
+            <div class="section-divider gold"></div>
+            <p class="section-subtitle reveal">Royal Oak & Beyond</p>
+            <div class="collection-grid-cards reveal">
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge gold-badge">Iconic</span>
+                        <img src="https://i.postimg.cc/FFgL1Hw3/30.jpg" alt="Royal Oak 15500ST" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Royal Oak 15500ST</h4>
+                        <p class="watch-ref">Ref. 15500ST.OO.1220ST.01</p>
+                        <p class="watch-price"><span class="currency">USD </span>$38,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/qBX3gvWh/31.jpg" alt="Royal Oak Offshore" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Royal Oak Offshore</h4>
+                        <p class="watch-ref">Ref. 26470ST.OO.A101CR.01</p>
+                        <p class="watch-price"><span class="currency">USD </span>$32,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/CMHqdx9R/32.jpg" alt="Royal Oak Chronograph" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Royal Oak Chronograph</h4>
+                        <p class="watch-ref">Ref. 26331ST.OO.1220ST.01</p>
+                        <p class="watch-price"><span class="currency">USD </span>$45,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge">Pre-Owned</span>
+                        <img src="https://i.postimg.cc/zDSg3G4R/33.jpg" alt="Royal Oak 15400ST" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Royal Oak 15400ST</h4>
+                        <p class="watch-ref">Ref. 15400ST.OO.1220ST.01</p>
+                        <p class="watch-price"><span class="currency">USD </span>$35,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge gold-badge">Rare</span>
+                        <img src="https://i.postimg.cc/SQ7MjxHX/34.jpg" alt="Royal Oak Concept" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Royal Oak Concept</h4>
+                        <p class="watch-ref">Ref. 26265FO.OO.D002CR.01</p>
+                        <p class="watch-price"><span class="currency">USD </span>$180,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-img-wrap">
+                        <span class="watch-badge gold-badge">Jumbo</span>
+                        <img src="https://i.postimg.cc/zDSg3G45/35.jpg" alt="Royal Oak 15202ST" loading="lazy">
+                    </div>
+                    <div class="watch-info">
+                        <h4 class="watch-model">Royal Oak 15202ST</h4>
+                        <p class="watch-ref">Ref. 15202ST.OO.1240ST.01</p>
+                        <p class="watch-price"><span class="currency">USD </span>$72,000</p>
+                        <a href="#contact" class="btn-card">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore Brands (Moved Before Showroom) -->
+    <section class="brands-new" id="explore">
+        <div class="container">
+            <h2 class="section-title reveal">Explore Brands</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle reveal">World-Renowned Watchmakers — 4 on Left, 4 on Right</p>
+            <div class="brands-new-grid reveal">
+                <div class="brand-mini-card"><img src="https://i.postimg.cc/C5X6xrZG/ddddd.avif" alt="Piaget"
+                        loading="lazy"><span class="brand-name-tag">PIAGET</span></div>
+                <div class="brand-mini-card"><img src="https://i.postimg.cc/KzXP4XQv/gggg-removebg-preview.png"
+                        alt="Vacheron Constantin" loading="lazy"><span class="brand-name-tag">VACHERON
+                        CONSTANTIN</span></div>
+                <div class="brand-mini-card"><img src="https://i.postimg.cc/vTkSZ219/rrr.webp" alt="Harry Winston"
+                        loading="lazy"><span class="brand-name-tag">HARRY WINSTON</span></div>
+                <div class="brand-mini-card"><img src="https://i.postimg.cc/9MVYQtgy/h.avif" alt="Rolex"
+                        loading="lazy"><span class="brand-name-tag">ROLEX</span></div>
+                <div class="brand-mini-card"><img src="https://i.postimg.cc/vTcNMwmt/yyyyy.avif" alt="F.P. Journe"
+                        loading="lazy"><span class="brand-name-tag">F.P. JOURNE</span></div>
+                <div class="brand-mini-card"><img src="https://i.postimg.cc/G2rxmJgD/j.avif" alt="Chopard"
+                        loading="lazy"><span class="brand-name-tag">CHOPARD</span></div>
+                <div class="brand-mini-card"><img src="https://i.postimg.cc/B6sBnc71/k.webp" alt="Graff"
+                        loading="lazy"><span class="brand-name-tag">GRAFF</span></div>
+                <div class="brand-mini-card"><img src="https://i.postimg.cc/63wfpLbq/l.webp" alt="Hublot"
+                        loading="lazy"><span class="brand-name-tag">HUBLOT</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Our Showroom 16:9 -->
+    <section class="showroom-section" id="showroom">
+        <div class="container">
+            <h2 class="section-title reveal">Visit Our Showroom</h2>
+            <div class="section-divider gold"></div>
+            <p class="section-subtitle reveal">Where Luxury Meets Ease</p>
+            <div class="showroom-content reveal">
+                <div class="showroom-text">
+                    <p>Tucked inside <strong>Concord Tower</strong> in Dubai Media City, our showroom is where luxury
+                        meets ease. Just 10 minutes away from Palm Jumeirah, it's a prime location and easy to access.
+                    </p>
+                    <p style="margin-top:1rem;">Step through the glass doors and you'll find a calm, well-lit space
+                        lined with some of the finest luxury watches in Dubai. It's boutique-style, but never
+                        intimidating as we keep things casual so you can take your time, ask questions, and talk watches
+                        with people who genuinely care.</p>
+                    <p style="margin-top:1rem;">Clients often drop in just to say hi (or grab a coffee). Whether you're
+                        browsing or buying, the vibe stays the same: <strong>welcoming, honest, and all about the
+                            experience.</strong></p>
+                </div>
+                <div class="showroom-img">
+                    <img src="https://i.postimg.cc/ZKs0yBHC/36.jpg" alt="TRX Showroom" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <h2 class="section-title reveal">What Our Clients Say</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle reveal">Trusted by Watch Enthusiasts Worldwide</p>
+            <div class="reviews-grid reveal">
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></div>
+                    <p class="review-text">"The attention to detail on my Rolex Submariner is simply breathtaking. TRX
+                        Royal Watches delivered exactly what they promised — authentic, pristine, and packaged like a
+                        dream."</p>
+                    <div class="review-author">Jean-Pierre Dubois<span>Paris, France</span></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></div>
+                    <p class="review-text">"Living in Milan, I have access to many luxury boutiques, but TRX Royal
+                        Watches surprised me with their impeccable service and competitive pricing. Highly recommended."
+                    </p>
+                    <div class="review-author">Alessandro Romano<span>Milan, Italy</span></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star-half-stroke"></i></div>
+                    <p class="review-text">"The Fossil Chronograph X I ordered is stunning, and the customer support
+                        team was incredibly responsive. Truly a global brand with outstanding service."</p>
+                    <div class="review-author">Mei-Lin Chen<span>Singapore</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Gallery with Text Overlays -->
+    <section class="image-slider-section" id="gallery">
+        <div class="container">
+            <h2 class="section-title reveal">Our Gallery & Services</h2>
+            <div class="section-divider gold"></div>
+            <p class="section-subtitle reveal">Explore the World of TRX</p>
+            <div class="image-slider reveal">
+                <!-- Slide 1 -->
+                <div class="slide-card">
+                    <div class="slide-img-wrap">
+                        <img src="https://i.postimg.cc/sgpdCbvN/37.jpg" alt="Sell Luxury Watches" loading="lazy">
+                    </div>
+                    <div class="slide-caption">
+                        <p class="slide-title">Sell Luxury Watches</p>
+                        <p class="slide-desc">Sell your watch to us in 15 mins</p>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="slide-card">
+                    <div class="slide-img-wrap">
+                        <img src="https://i.postimg.cc/9QG5Hsrg/38.jpg" alt="Watch Servicing" loading="lazy">
+                    </div>
+                    <div class="slide-caption">
+                        <p class="slide-title">Watch Servicing</p>
+                        <p class="slide-desc">Regular servicing & repairs for high-end timepieces</p>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="slide-card">
+                    <div class="slide-img-wrap">
+                        <img src="https://i.postimg.cc/Mpk24zpJ/39.jpg" alt="Watch Accessories" loading="lazy">
+                    </div>
+                    <div class="slide-caption">
+                        <p class="slide-title">Explore Accessories</p>
+                        <p class="slide-desc">Wide range of watch accessories</p>
+                    </div>
+                </div>
+                <!-- Slide 4 -->
+                <div class="slide-card">
+                    <div class="slide-img-wrap">
+                        <img src="https://i.postimg.cc/K8nShCRq/40.jpg" alt="Trade Watches" loading="lazy">
+                    </div>
+                    <div class="slide-caption">
+                        <p class="slide-title">Trade High-End Watches</p>
+                        <p class="slide-desc">Trade your watch for another one</p>
+                    </div>
+                </div>
+                <!-- Slide 5 -->
+                <div class="slide-card">
+                    <div class="slide-img-wrap">
+                        <img src="https://i.postimg.cc/6psJSBpJ/41.jpg" alt="Buy Premium Watches" loading="lazy">
+                    </div>
+                    <div class="slide-caption">
+                        <p class="slide-title">Buy Premium Watches</p>
+                        <p class="slide-desc">Buy your next luxury watch from us</p>
+                    </div>
+                </div>
+                <!-- Slide 6 -->
+                <div class="slide-card">
+                    <div class="slide-img-wrap">
+                        <img src="https://i.postimg.cc/Z5ktgJKG/42.jpg" alt="Consign Your Watch" loading="lazy">
+                    </div>
+                    <div class="slide-caption">
+                        <p class="slide-title">Consign Your Watch</p>
+                        <p class="slide-desc">Consign your watch with us</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Authentication Section -->
+    <section class="auth-section" id="authentication">
+        <div class="container">
+            <div class="auth-content reveal">
+                <h2 class="section-title">How Do We Make Sure the Pre-Owned Luxury Watch Is Original?</h2>
+                <div class="section-divider"></div>
+                <p class="auth-intro">One of the major problems with buying luxury watches in Dubai is that one can
+                    easily fall for a good replica. Unfortunately, the fakes are getting better and hard to spot these
+                    days. This is why, we have partnered up with <strong>ChronoStreet</strong>, Dubai's Leading Luxury
+                    Watch Service Center to get all our watches inspected and authenticated by them. Their team consists
+                    of highly talented watchmakers with over 30 years of experience working with watches like Rolex, AP,
+                    Patek Philippe and more. With the level of experience they have, they can almost immediately tell if
+                    there is something wrong with a watch. We only list the watch on our website, once it gets a green
+                    signal from the experts.</p>
+                <p style="text-align:center;font-weight:600;margin-top:1rem;">Here's how the watch experts determine if
+                    the watch is 100% genuine and good for our clients.</p>
+                <img src="https://i.postimg.cc/3wcPXh6N/43.jpg" alt="Watch Authentication" class="auth-img-mid"
+                    loading="lazy">
+                <div class="auth-text-block">
+                    <h4>Examine the Watch Inside Out</h4>
+                    <p>Fakes or super fakes have got really close to counterfeiting the original design (for better or
+                        for worse). However, one can look closely at a few things to identify if the watch is real or
+                        fake. Upon looking at the tiny details, our horologists can determine if the watch is real or
+                        fake. Most of these luxury brands infuse a tiny detail to tackle counterfeiting. Besides that,
+                        our team also disassembles the watch to check if the internals have never been replaced and are
+                        in good functional condition. After a thorough check using their professional-grade equipment,
+                        our horologists can determine if the watch is fake or real.</p>
+                </div>
+                <div class="auth-text-block">
+                    <h4>Box and Paperwork</h4>
+                    <p>While buying a pre-owned watch, the most important thing is the box and paperwork. This not only
+                        helps us determine the watch's originality but also gives us the authenticity of the purchase.
+                        If the two things are present, we can be sure that the watch was bought and not stolen.</p>
+                </div>
+                <div class="auth-text-block">
+                    <h4>Service History of the Watch</h4>
+                    <p>Just like buying a pre-owned car, we need to go through the service history of the premium watch.
+                        This helps us determine whether the watch was well taken care of and serviced in a timely
+                        manner. We not only go through the service history but also check the smooth running of the
+                        watch ourselves. With this, we can ensure that our customers get the best experience with their
+                        newly purchased watches.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Showcase (Original 2.1) -->
+    <section class="video-showcase">
+        <div class="container">
+            <h2 class="section-title reveal">Watch Our Story</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle reveal">Experience the Craftsmanship</p>
+            <div class="video-wrapper-16-9 reveal">
+                <video autoplay muted loop playsinline>
+                    <source src="videos/2.1.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <div class="section-divider gold"></div>
+            <p class="section-subtitle reveal">We'd Love to Hear From You</p>
+            <div class="contact-box reveal">
+                <p
+                    style="font-size:0.75rem;color:#888;margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:0.05em;">
+                    All fields marked as * are required</p>
+                <form
+                    onsubmit="event.preventDefault();alert('✅ Thank you! Your message has been received. Our team will get back to you shortly.');">
+                    <div class="form-group">
+                        <label>Full Name <span>*</span></label>
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number <span>*</span></label>
+                        <input type="tel" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address <span>*</span></label>
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <label>What Are You Looking For? <span>*</span></label>
+                        <select required>
+                            <option value="">Select an option</option>
+                            <option value="Buy">Buy</option>
+                            <option value="Sell">Sell</option>
+                            <option value="Consignment">Consignment</option>
+                            <option value="Trade">Trade / Swap</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Your Message <span>*</span></label>
+                        <textarea placeholder="Your Message" required></textarea>
+                    </div>
+                    <div class="contact-btns">
+                        <button type="submit" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i>
+                            WhatsApp</button>
+                        <button type="submit" class="btn btn-email"><i class="fa-solid fa-envelope"></i> Email
+                            Us</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title reveal">Our Location</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle reveal">Visit Us in Dubai</p>
+            <div class="map-wrapper reveal">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.74529707937!2d55.27078261501095!3d25.19708008388205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43348a67e24b%3A0xff45e502e1ceb7e2!2sBurj+Khalifa!5e0!3m2!1sen!2sus!4v1617974401000!5m2!1sen!2sus"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="Our Location"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>TRX Royal Watches</h4>
+                    <p>Premium luxury timepieces for the discerning collector. Every watch comes with a certificate of
+                        authenticity. Elevate your wrist game.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Returns & Exchange</a></li>
+                        <li><a href="#">Warranty Info</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p><i class="fa-solid fa-envelope"></i> support@trxroyalwatches.com<br><i
+                            class="fa-solid fa-phone"></i> +1 (800) 123-4567<br><i class="fa-solid fa-location-dot"></i>
+                        New York, NY 10001, USA</p>
+                </div>
+            </div>
+            <!-- Payment Icons -->
+            <div class="payment-icons">
+                <div class="pay-card"><img src="https://i.postimg.cc/4NyVMTF6/american-express-svgrepo-com.jpg"
+                        alt="American Express"></div>
+                <div class="pay-card"><img src="https://i.postimg.cc/CL5ktV6b/apple-pay-svgrepo-com.jpg"
+                        alt="Apple Pay">
+                </div>
+                <div class="pay-card"><img src="https://i.postimg.cc/jd2P9rk6/google-pay-svgrepo-com.jpg"
+                        alt="Google Pay"></div>
+                <div class="pay-card"><img src="https://i.postimg.cc/dt3rXKSr/mastercard-svgrepo-com.jpg"
+                        alt="Mastercard"></div>
+                <div class="pay-card"><img src="https://i.postimg.cc/PrJYckFm/visa-classic-svgrepo-com.jpg" alt="Visa">
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TRX Royal Watches. All Rights Reserved. | Luxury Watches &amp; Accessories</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/18001234567" class="whatsapp-float" target="_blank" rel="noopener"
+        aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+    <script>
+        // Hamburger
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        hamburger.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+        navLinks.querySelectorAll('a').forEach(link => { link.addEventListener('click', () => { navLinks.classList.remove('active'); }); });
+
+        // Back to Top
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 600) { backToTop.classList.add('show'); } else { backToTop.classList.remove('show'); }
+        });
+        backToTop.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+        // Smooth anchor scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) { target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+            });
+        });
+
+        // Reveal on scroll
+        const revealElements = document.querySelectorAll('.reveal');
+        const observerOptions = { root: null, rootMargin: '0px 0px -40px 0px', threshold: 0.08 };
+        const revealCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        };
+        const observer = new IntersectionObserver(revealCallback, observerOptions);
+        revealElements.forEach(el => observer.observe(el));
+
+        // Navbar scroll shadow
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Bottom Nav - highlight active
+        const bottomNavLinks = document.querySelectorAll('.mobile-bottom-nav a[href^="#"]');
+        const sections = [];
+        bottomNavLinks.forEach(link => {
+            const id = link.getAttribute('href');
+            const section = document.querySelector(id);
+            if (section) sections.push({ link, section, id });
+        });
+        window.addEventListener('scroll', () => {
+            let currentId = '';
+            sections.forEach(({ link, section, id }) => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top <= 200 && rect.bottom >= 200) {
+                    currentId = id;
+                }
+            });
+            bottomNavLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === currentId) link.classList.add('active');
+            });
+        });
+
+        console.log('👑 TRX Royal Watches — Premium Luxury Collection Ready | Updated with specific collage & clean hero');
+    </script>
+</body>
+
+</html>
